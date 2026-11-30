@@ -1,2 +1,2 @@
-# WYY-girls-basketball
-WYY girls basketball
+# wyy-girls-basketball
+wyy girls basketball
